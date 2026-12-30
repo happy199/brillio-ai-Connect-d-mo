@@ -1,0 +1,15 @@
+{
+  "name": "brillio-aiconnect-demo",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "description": "Brillio Africa career guidance chat built with TensorPass AI Connect, answers run on each visitor's own AI account.",
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2"
+  }
+}

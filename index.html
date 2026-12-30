@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Brillio Africa, orientation avec AI Connect</title>
+    <link rel="mcp" href="/mcp/server-card" />
+    <script src="https://cdn.jsdelivr.net/npm/@tensorpass/aiconnect-elements@0.1/dist/aiconnect-elements.js" defer></script>
+    <style>
+      body { margin: 0; background: var(--aic-ground); color: var(--aic-ink); font-family: system-ui, sans-serif; }
+      main { display: grid; gap: 20px; max-width: 760px; margin: 0 auto; padding: 32px 20px 80px; }
+      h1 { margin: 0; font-size: clamp(30px, 4vw, 42px); letter-spacing: -0.02em; }
+      p { margin: 0; color: var(--aic-muted); font-size: 17px; line-height: 1.5; }
+      aiconnect-chat { --aic-inline-height: 640px; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Un jeune, un choix, un mentor</h1>
+      <p>Démo Brillio Africa avec AI Connect de TensorPass. Le chat cherche des métiers adaptés aux jeunes en Afrique, et chaque réponse tourne sur le compte IA du visiteur. Brillio garde l'humain au centre : conseillers certifiés et mentors, l'IA en appui.</p>
+      <aiconnect-chat variant="inline" mcp="/api/mcp" heading="Conseiller d'orientation Brillio" credit locale="fr"
+        system="Tu aides les jeunes en Afrique à choisir un métier. Cherche dans le catalogue avec l'outil avant chaque proposition. Explique les perspectives en Afrique et le regard par rapport à l'IA. Réponds dans la langue du visiteur, simplement, et rappelle qu'un conseiller humain Brillio peut prendre le relais."
+        suggestions='["J'aime la technologie, études courtes", "Je veux aider les gens", "Un métier d'avenir avec le solaire"]'
+        tool-labels='{"search_careers": "Recherche de métiers"}'></aiconnect-chat>
+    </main>
+  </body>
+</html>
